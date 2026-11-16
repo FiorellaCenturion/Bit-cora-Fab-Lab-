@@ -267,9 +267,15 @@ Una vez completado el llenado, dejamos secar las piezas al sol durante aproximad
 {% step %}
 ### **Desmolde y acabados finales**
 
-Como última etapa, retiré los anillos de los moldes de silicona y revisé cada pieza para identificar posibles imperfecciones generadas durante el proceso de reproducción.
+Como última etapa, retiré los anillos de los moldes de silicona y revisé cada pieza para identificar posibles imperfecciones generadas durante el proceso de reproducción, me enconté con una de las piezas incompletas y otra con un desborde de resina, la última pieza que realicé con el molde de corazón salió bastante bien solo que con algunas burbujitas, esa pieza la realicé utilizando la resina que me sobró colocandola en un molde ya existente, para no desperdiciar resina :)
 
-Luego realicé algunos ajustes y lijados para corregir los pequeños excedentes de material y mejorar el acabado superficial de los anillos.
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FmmZfqI6qWYrsfAE2fZxj%2Fuploads%2FcrV3alG5duRo3iFw8J2k%2FVideo%20Project%2039.mp4?alt=media&token=104bf876-56c9-474e-a6f4-0ab2096ffbcf" %}
+
+Luego realicé algunos ajustes, lavé las piezas con agua y detergente para poder sacarle el antiadherente que le habíamos colocado y luego fui cortando con la ayuda de un alicate los excedentes y por último lijé poquito para corregir los pequeños excedentes de material y mejorar el acabado superficial de los anillos.
+
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FmmZfqI6qWYrsfAE2fZxj%2Fuploads%2Fp6GpXRYzSalbWQi6UDZv%2FVideo%20Project%2039%20(1).mp4?alt=media&token=130e996d-17fa-409a-a184-223de0c0bca2" %}
+
+<div><figure><img src="../.gitbook/assets/WhatsApp Image 2026-11-16 at 9.31.41 AM.jpeg" alt=""><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/WhatsApp Image 2026-11-16 at 9.31.41 AM (2).jpeg" alt=""><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/WhatsApp Image 2026-11-16 at 9.31.41 AM (1).jpeg" alt=""><figcaption></figcaption></figure></div>
 
 De esta manera, finalizamos el proceso de fabricación, obteniendo las piezas diseñadas inicialmente en Rhinoceros y reproducidas posteriormente mediante moldes de silicona y resina epóxica.
 {% endstep %}
