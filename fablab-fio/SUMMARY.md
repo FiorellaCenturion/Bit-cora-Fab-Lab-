@@ -22,3 +22,8 @@
   * [La torre más alta de fideos](modulo-3-impresion-3d/la-torre-mas-alta-de-fideos.md)
 * [Módulo 4 • Impresión 3D con resina](modulo-4-impresion-3d-con-resina/README.md)
   * [Accesorios en resina](modulo-4-impresion-3d-con-resina/accesorios-en-resina.md)
+* [Módulo 5 • Fresado y mecanizado CNC](modulo-5-fresado-y-mecanizado-cnc/README.md)
+  * [Test de velocidad y precisión](modulo-5-fresado-y-mecanizado-cnc/test-de-velocidad-y-precision.md)
+  * [Test de Encastre](modulo-5-fresado-y-mecanizado-cnc/test-de-encastre.md)
+  * [Banco paramétrico con Grasshopper](modulo-5-fresado-y-mecanizado-cnc/banco-parametrico-con-grasshopper.md)
+  * [Felix Candela](modulo-5-fresado-y-mecanizado-cnc/felix-candela.md)
